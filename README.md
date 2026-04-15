@@ -7,7 +7,7 @@ I'm Arturo Acosta Andrade, a full-time student attending ASU and majoring in App
 Here are some ideas to get you started:
 
 -->
-- 🔭 I’m currently working on an IoT Industrial Intrusion Detection System.
+- 🔭 I’m currently working on an IoT Industrial Intrusion Detection System. Check it out [here!](https://github.com/aacost62/SCADA-GUARD)
 - 🌱 I’m currently learning Git, JavaScript, and HTML.
 - 📫 How to reach me:
   - Personal: acostaandradearturo@gmail.com
